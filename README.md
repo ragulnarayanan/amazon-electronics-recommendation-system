@@ -21,15 +21,6 @@ When a user searches for a product, the system runs a hybrid search that combine
 - **Aspect-based** feature extraction (battery, sound quality, durability, etc.)
 - **Abstractive summaries** generated via Pegasus transformer
 
-### ⚡ **Performance**
-- **NDCG@10**: 0.854
-- **Recall@10**: 1.0
-- **Average latency**: <500ms (cached), <3s (uncached)
-
-### 📈 **Monitoring**
-- Real-time query analytics
-- Latency breakdown visualization
-- Cache hit rate tracking
 
 ---
 
